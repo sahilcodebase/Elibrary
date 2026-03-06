@@ -1,12 +1,13 @@
 
 
+import Banner from '@/app/(home)/components/Banner'
 import React from 'react'
 
 const page = () => {
   return (
-    <div>
-      This is home page 
-    </div>
+  <>
+  <Banner />
+  </>
   )
 }
 
