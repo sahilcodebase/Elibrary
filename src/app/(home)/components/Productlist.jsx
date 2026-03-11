@@ -17,7 +17,7 @@ const Productlist = async () => {
   return (
     <>
 
-      <div className='max-w-3xl py-5 mb-16   mx-auto '>
+      <div className='max-w-3xl py-5 mb-8 lg:mb-16   mx-auto '>
 
         <div className='grid grid-cols-1  lg:grid-cols-3 gap-5 '>
           {result.map((data, index) => {

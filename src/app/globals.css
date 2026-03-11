@@ -1,1 +1,7 @@
 @import "tailwindcss";
+
+/* prevent any element from causing a horizontal scrollbar */
+html,
+body {
+  overflow-x: hidden;
+}
