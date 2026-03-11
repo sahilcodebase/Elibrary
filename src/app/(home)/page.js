@@ -1,20 +1,12 @@
 
 
 import Banner from '@/app/(home)/components/Banner'
-import React from 'react'
+import React, { Suspense } from 'react'
 import Productlist from './components/Productlist'
+import Loader from '@/components/Loader'
 
-const  page =  async() => {
+const  page =() => {
 
-  const response =  await fetch("https://gutendex.com/books/",{cache:'no-store'})
-  
-  
- if (!response.ok) {
-    throw new Error("Books not loaded")
-  }
-  
-  const books = await response.json()
-  const result = books.results
 
   // data fetching 
   //  server Components --- redner first on server then client
@@ -22,7 +14,11 @@ const  page =  async() => {
   return (
   <>
   <Banner />
-  <Productlist result = {result } /> 
+ 
+ <Suspense fallback= {<Loader />} >
+
+   <Productlist /> 
+ </Suspense>
   </>
   )
 }

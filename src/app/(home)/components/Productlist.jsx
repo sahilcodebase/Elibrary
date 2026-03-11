@@ -2,7 +2,17 @@ import Image from 'next/image'
 import Link from 'next/link'
 import React from 'react'
 
-const Productlist = ({result}) => {
+const Productlist = async() => {
+ const response =  await fetch("https://gutendex.com/books/",{cache:'no-store'})
+  
+  
+ if (!response.ok) {
+    throw new Error("Books not loaded")
+  }
+  
+  const books = await response.json()
+  const result = books.results
+
    
   return (
     <>
