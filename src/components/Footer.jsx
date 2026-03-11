@@ -3,7 +3,7 @@ import React from 'react'
 
 const Footer = () => {
   return (
-    <div className='mt-4 text-xl py-2 flex gap-4 justify-center border-t  text-center'>
+    <div className='mt-4 lg:text-xl   py-4 px-4 flex gap-4 justify-center border-t  text-center text-sm'>
         &copy; {new Date().getFullYear()} Elibrary All rights reserved
 
         <div>
