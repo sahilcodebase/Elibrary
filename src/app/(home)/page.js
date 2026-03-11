@@ -6,7 +6,7 @@ import Productlist from './components/Productlist'
 
 const  page =  async() => {
 
-  const response =  await fetch("https://gutendex.com/books/")
+  const response =  await fetch("https://gutendex.com/books/",{cache:'no-store'})
   
   
  if (!response.ok) {
@@ -15,6 +15,7 @@ const  page =  async() => {
   
   const books = await response.json()
   const result = books.results
+
   // data fetching 
   //  server Components --- redner first on server then client
   // client Componets --- first render on server then client

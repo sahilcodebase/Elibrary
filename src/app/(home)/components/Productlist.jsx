@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import Link from 'next/link'
 import React from 'react'
 
 const Productlist = ({result}) => {
@@ -31,7 +32,7 @@ const Productlist = ({result}) => {
              })}
 
                  
-                     <button className='border mt-2 rounded w-24 hover:bg-orange-600 hover:text-white transition-all border-orange-600 py-1 px-2  font-extralight text-sm  text-orange-700'>Read More</button>
+                   <Link href={`/boook/${data.id}`}>  <button className='border mt-2 rounded w-24 hover:bg-orange-600 hover:text-white transition-all border-orange-600 py-1 px-2  font-extralight text-sm  text-orange-700'>Read More</button></Link>
                     
                  </div>
             </div>
