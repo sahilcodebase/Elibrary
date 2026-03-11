@@ -2,6 +2,7 @@
 const nextConfig = {
   images: {
   domains: ["www.gutenberg.org"]
+   
 }
   /* config options here */
 };
